@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Foodie Restaurant</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="home">
+        <nav class="navbar container">
+            <h1 class="logo">Foodie<span>.</span></h1>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO FOODIE</p>
+            <h2>Enjoy Delicious Food Every Day</h2>
+            <p>Fresh ingredients, amazing taste, and unforgettable moments.</p>
+            <a href="#menu" class="btn">Explore Menu</a>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="section container">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900"
+                 alt="Restaurant dining">
+        </div>
+
+        <div class="about-text">
+            <p class="subtitle">ABOUT US</p>
+            <h2>We Cook With Love</h2>
+            <p>
+                Foodie Restaurant offers delicious meals prepared
+                with fresh ingredients and passion.
+                Our goal is to make every meal special.
+            </p>
+            <a href="#contact" class="btn">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers section">
+        <div class="container">
+            <p class="subtitle">SPECIAL OFFERS</p>
+            <h2>Our Best Deals</h2>
+
+            <div class="offer-cards">
+                <div class="offer-card">
+                    <i class="fas fa-pizza-slice"></i>
+                    <h3>Pizza Combo</h3>
+                    <p>Pizza + Drink</p>
+                    <strong>$12</strong>
+                </div>
+
+                <div class="offer-card">
+                    <i class="fas fa-burger"></i>
+                    <h3>Burger Meal</h3>
+                    <p>Burger + Fries + Drink</p>
+                    <strong>$10</strong>
+                </div>
+
+                <div class="offer-card">
+                    <i class="fas fa-ice-cream"></i>
+                    <h3>Dessert Deal</h3>
+                    <p>Sweet dessert for you</p>
+                    <strong>$7</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="section container">
+        <p class="subtitle">OUR MENU</p>
+        <h2>Explore Our Delicious Food</h2>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pizza">Pizza</button>
+            <button class="filter-btn" data-filter="burger">Burger</button>
+            <button class="filter-btn" data-filter="dessert">Dessert</button>
+        </div>
+
+        <div class="menu-items">
+
+            <div class="menu-item" data-category="pizza">
+                <div>
+                    <h3>Margherita Pizza</h3>
+                    <p>Fresh cheese and tomato</p>
+                </div>
+                <span>$12</span>
+            </div>
+
+            <div class="menu-item" data-category="pizza">
+                <div>
+                    <h3>Chicken Pizza</h3>
+                    <p>Chicken and mozzarella</p>
+                </div>
+                <span>$15</span>
+            </div>
+
+            <div class="menu-item" data-category="burger">
+                <div>
+                    <h3>Classic Burger</h3>
+                    <p>Beef, lettuce and cheese</p>
+                </div>
+                <span>$10</span>
+            </div>
+
+            <div class="menu-item" data-category="burger">
+                <div>
+                    <h3>Chicken Burger</h3>
+                    <p>Crispy chicken and sauce</p>
+                </div>
+                <span>$11</span>
+            </div>
+
+            <div class="menu-item" data-category="dessert">
+                <div>
+                    <h3>Chocolate Cake</h3>
+                    <p>Rich chocolate flavor</p>
+                </div>
+                <span>$7</span>
+            </div>
+
+            <div class="menu-item" data-category="dessert">
+                <div>
+                    <h3>Ice Cream</h3>
+                    <p>Vanilla and chocolate</p>
+                </div>
+                <span>$5</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Daytime Schedule -->
+    <section class="schedule">
+        <div class="schedule-content">
+            <p class="subtitle">VISIT US</p>
+            <h2>Our Working Hours</h2>
+            <p>Monday - Friday: 10:00 AM - 11:00 PM</p>
+            <p>Saturday - Sunday: 12:00 PM - 12:00 AM</p>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section container">
+        <p class="subtitle">OUR GALLERY</p>
+        <h2>Delicious Moments</h2>
+
+        <div class="gallery-grid">
+            <img class="gallery-img"
+            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+            alt="Pizza">
+
+            <img class="gallery-img"
+            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+            alt="Burger">
+
+            <img class="gallery-img"
+            src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
+            alt="Food">
+
+            <img class="gallery-img"
+            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600"
+            alt="Dessert">
+
+            <img class="gallery-img"
+            src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600"
+            alt="Salad">
+
+            <img class="gallery-img"
+            src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600"
+            alt="Grilled food">
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button id="close-lightbox" aria-label="Close image">&times;</button>
+        <img id="lightbox-image" src="" alt="Selected food">
+    </div>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section">
+        <div class="container contact-container">
+
+            <div class="contact-info">
+                <p class="subtitle">CONTACT US</p>
+                <h2>Get In Touch</h2>
+                <p><i class="fas fa-phone"></i> +123 456 789</p>
+                <p><i class="fas fa-envelope"></i> info@foodie.com</p>
+                <p><i class="fas fa-location-dot"></i> Cairo, Egypt</p>
+
+                <div class="social-icons">
+                    <a href="https://facebook.com" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="https://instagram.com" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <form id="contact-form" class="contact-form" novalidate>
+                <input type="text" id="name" placeholder="Your Name">
+                <input type="email" id="email" placeholder="Your Email">
+                <textarea id="message" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+                <p id="form-message" aria-live="polite"></p>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Foodie Restaurant. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript Modules -->
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
